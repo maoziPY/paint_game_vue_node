@@ -48,5 +48,13 @@ module.exports = {
             template: './index.html',
             inject: 'body'
         })
-    ]
+    ],
+    devServer: {
+        static: {
+            directory: path.join(__dirname, 'server/static'),
+        },
+        port: 8080,
+        hot: true,
+        open: false,
+    },
 }

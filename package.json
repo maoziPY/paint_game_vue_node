@@ -9,7 +9,7 @@
     "watch": "webpack --watch",
     "start": "webpack --watch --config webpack.dev.js",
     "prod": "webpack --config webpack.prod.js",
-    "server": "webpack-dev-server"
+    "server": "webpack serve"
   },
   "dependencies": {
     "mongodb": "^3.1.8",
@@ -29,7 +29,7 @@
     "vue-loader": "^15.2.4",
     "vue-template-compiler": "^2.5.16",
     "webpack": "^4.10.2",
-    "webpack-cli": "^2.1.4",
-    "webpack-dev-server": "^3.1.4"
+    "webpack-cli": "^4.10.0",
+    "webpack-dev-server": "^4.15.2"
   }
 }
